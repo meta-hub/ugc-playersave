@@ -1,0 +1,9 @@
+dependencies = ["spawn"]
+
+[resource]
+description = "Keeps what a player carries: cash, bank balance, weapons, ammo and health. It is saved as they play and given back on every visit, once they have chosen a character and arrived. Needs the Spawn mod, which the store installs with it."
+version = "0.1.0"
+
+[scripts]
+server = ["server.lua"]
+client = ["weapons.lua", "client.lua"] # weapons.lua sets WEAPONS
